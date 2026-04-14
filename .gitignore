@@ -1,0 +1,7 @@
+EnviromentQA/
+__pycache__/
+.pytest_cache/
+*.pyc
+src/allure-results/
+src/allure-report/
+src/img/
